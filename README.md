@@ -30,4 +30,4 @@ python plots.py
 - `exp2_quad` is only for `0 < Re(alpha) < 1`.
 - `wx` is left unimplemented as the notes I had were ambiguous over parentheses & exponential factors
 - Match b/w runs are only a check for consistency at the chosen values and not an analytical proof.# calculus
-# calculus
+
